@@ -1,0 +1,161 @@
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url(fonts/instrument-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--creme:#ffefe7;--castanho:#3f1c10;--barro:#a8563b;--p:clamp(17px,.55vw + 10.5px,21px);--lead:clamp(19px,.75vw + 10.5px,25px);--mini:clamp(15px,.3vw + 11.5px,17.5px);
+--h1:clamp(54px,min(7.4vw,14.5vh),144px);--h2:clamp(42px,min(5.1vw,10.4vh),96px);--h3:clamp(32px,2.5vw,46px);--pad:clamp(56px,min(8vw,10vh),104px);--gut:max(5vw,18px,(100% - 1720px)/2)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--creme) url(grao.png);color:var(--castanho);font:var(--p)/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2,h3{color:var(--castanho);letter-spacing:-.01em}.dark h2,.dark h3{color:inherit}
+h1{font-size:var(--h1);line-height:.96}h2{font-size:var(--h2);line-height:1}h3{font-size:var(--h3)}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid #c56a4b;outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:12px}
+.btn,.breath button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:0;border-radius:99px;background:var(--castanho);color:#fff;font:600 var(--p)/1.2 Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover,.breath button:hover{background:var(--barro)}
+.btn.small{min-height:44px;font-size:var(--mini);padding:8px 20px}
+.btn.light{background:var(--creme);color:var(--castanho)}.btn.light:hover{background:#fff}
+
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:28px;height:64px;padding:0 var(--gut);background:var(--creme) url(grao.png)}
+.logo{display:grid;font-weight:600;font-size:var(--p);line-height:1.15;white-space:nowrap;text-decoration:none;margin-right:auto;color:var(--castanho)}
+nav{display:flex;gap:24px}nav a{text-decoration:none;padding:10px 0;font-size:var(--mini)}nav a:hover{text-decoration:underline}
+
+.hero{position:relative;background:var(--creme) url(grao.png);min-height:min(860px,calc(100svh - 64px));padding:clamp(28px,6vh,72px) var(--gut) 32px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero-text,.breath{position:relative}
+.hero-text{max-width:52vw}.hero-text p{font-size:var(--lead);line-height:1.5;max-width:40ch;margin:22px 0 28px}
+.breath{align-self:flex-end;display:flex;align-items:center;gap:16px;background:#fff;border-radius:99px;padding:8px 26px 8px 8px}
+.breath button{background:var(--barro)}.breath button:hover{background:#8c432b}
+.breath p{min-width:15.5em;font-weight:500}
+
+.band{padding:var(--pad) var(--gut)}
+.band>*{max-width:1720px;margin-inline:auto}
+.band>h2{text-align:left}
+.dark{background:var(--castanho) url(grao.png);color:var(--creme)}
+.lead{font-size:var(--lead);line-height:1.5;margin-top:16px}.band>.lead{margin-top:16px}
+.hoje{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);margin-top:36px;align-items:stretch}
+.frases{display:grid}
+.frases button{font:400 clamp(25px,min(2.4vw,4.3vh),42px)/1.15 "Instrument Serif",Georgia,serif;text-align:left;color:#cfaea1;background:none;border:0;border-top:1px solid #7a4c3b;padding:clamp(9px,1.6vh,16px) 0;min-height:48px;cursor:pointer;transition:color .3s,padding .35s cubic-bezier(.2,.8,.2,1)}
+.frases button:hover{color:#fff}
+.frases button{position:relative}.frases button::before{content:"";position:absolute;left:0;top:50%;width:34px;height:4px;border-radius:4px;background:#c56a4b;transform:scaleX(0);transform-origin:0 50%;transition:transform .35s}
+.frases button[aria-pressed=true]{color:var(--creme);font-style:italic;padding-left:50px}.frases button[aria-pressed=true]::before{transform:none}
+.resposta{background:var(--creme) url(grao.png);color:var(--castanho);border-radius:28px;padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:28px}
+.resposta p{font-size:var(--lead);line-height:1.5}
+
+.servicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:44px}
+.servicos svg{width:100%;display:block;margin-bottom:18px;overflow:hidden}
+svg path,svg rect{fill:none;stroke:var(--castanho);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+svg .alt{stroke:var(--barro)}
+.servicos p{margin-top:12px}
+
+.dark .fio path{stroke:var(--creme)}
+.fio{width:100%;height:clamp(80px,12vw,160px);display:block;margin-top:28px}.fio path{vector-effect:non-scaling-stroke;stroke-width:6}
+.passos{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.passos p{margin-top:10px}
+
+.sobre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:center}
+.retrato{border-radius:28px;aspect-ratio:4/5;overflow:hidden;position:relative}
+.retrato img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.sobre p{margin-top:20px}
+dl{margin:32px 0 0}dl div{display:grid;grid-template-columns:11.5em minmax(0,1fr);gap:4px 20px;padding:12px 0;border-top:1px solid #e3c5b8}
+dt{font-weight:600}dd{margin:0}
+.falta{border:1.5px dashed currentColor;border-radius:6px;padding:1px 9px;font-size:.93em}
+
+.faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px)}
+details{border-top:1.5px solid var(--castanho)}details:last-child{border-bottom:1.5px solid var(--castanho)}
+summary{cursor:pointer;font-weight:600;font-size:calc(var(--p)*1.1);padding:clamp(13px,2vh,20px) 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;line-height:1}details[open] summary::after{content:"\2212"}
+details p{padding-bottom:22px;line-height:1.75}
+
+.convite{margin-top:28px}
+.convite>p{font-size:var(--lead);line-height:1.5;max-width:44ch}
+.convite .btn{margin-top:32px;min-height:58px;padding-inline:34px;font-size:calc(var(--p)*1.1)}
+.precos{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:4px 26px;font-size:var(--mini);color:#dcbfb3}
+
+footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding:26px var(--gut);border-top:1px solid #e3c5b8;font-size:var(--mini)}
+footer a{display:inline-block;padding:8px 0;margin-right:20px}
+
+@media(max-width:900px){nav{display:none}.servicos{grid-template-columns:1fr;gap:40px}.servicos svg{max-width:360px}}
+@media(max-width:760px){
+ .hoje,.sobre,.faq,.passos{grid-template-columns:minmax(0,1fr)}
+ .hero-text{max-width:none}
+ .hero{min-height:min(860px,calc(100svh - 64px));gap:250px;padding-top:24px;padding-bottom:20px}
+ .breath{align-self:stretch;border-radius:28px;flex-direction:column;align-items:stretch;text-align:center;gap:6px;padding:8px 8px 12px}.breath p{min-width:0;max-width:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ---- Com movimento: main.js põe .rola no <html> e o canvas passa a ser o fundo de toda a página ---- */
+#ajuda h2{max-width:24ch;margin-inline:0}
+.rola{scroll-padding-top:64px}
+.rola #nos{position:fixed;inset:0;height:100lvh;z-index:-1}
+.rola body::after{content:"";position:fixed;inset:0;z-index:-1;background:url(grao.png);pointer-events:none}
+.rola .hero,.rola .band{background:none}
+.rola .hero{min-height:calc(100svh - 64px);overflow:visible;margin-bottom:12vh}
+.rola .band{min-height:calc(100svh - 64px);display:flex;flex-direction:column;justify-content:center}
+.rola .band>*{width:100%}
+.rola footer{border-top:0;padding-top:84px;background:none}
+.rola #marcar{padding-bottom:280px}
+.rola .top{transition:background-color .45s,color .45s}
+.rola .top.escuro{background-color:var(--castanho);color:var(--creme)}
+.rola .logo{color:inherit}
+.rola .top .btn{transition:background-color .45s,color .45s}
+.rola .top.escuro .btn{background:var(--creme);color:var(--castanho)}
+.rola .vao{height:clamp(170px,26vh,230px)}.rola .fio{display:none}
+
+/* frases presas ao ecrã, uma por passo */
+.rola #hoje.preso{padding-block:0;justify-content:flex-start;height:320vh}
+.rola .pino{padding-block:var(--pad)}
+.rola .preso .pino{position:sticky;top:64px;min-height:calc(100svh - 64px);padding-block:24px;display:flex;flex-direction:column;justify-content:center}
+.rola #hoje:not(.preso){padding-block:0}
+.troca{animation:troca .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes troca{from{opacity:0;transform:translateY(22px)}}
+
+/* entradas: acontecem uma vez, quando a peça chega ao ecrã */
+.rola .palavra,.rola .sobe{opacity:0;transition:opacity .8s,transform 1s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i,0)*70ms)}
+.rola .palavra{display:inline-block;transform:translateY(.7em) rotate(6deg);transform-origin:0 100%}
+.rola .sobe{transform:translateY(54px)}
+.rola .sobe.vem,.rola .vem .palavra{opacity:1;transform:none}
+.rola .traco{stroke-dasharray:1 1.1;stroke-dashoffset:1;opacity:0;transition:stroke-dashoffset 1.9s cubic-bezier(.5,0,.2,1) .25s,opacity .2s .25s}
+.rola .vem .traco{stroke-dashoffset:0;opacity:1}
+.rola .retrato{clip-path:inset(100% 0 0 0 round 28px);transition:clip-path 1.3s cubic-bezier(.16,1,.3,1)}
+.rola .retrato.vem{clip-path:inset(0 0 0 0 round 28px)}
+.rola .retrato img{height:112%;transform:translateY(calc(var(--p,0)*-10.7%))}
+@media(max-width:760px){
+ .rola .band{min-height:0}
+ .rola #ajuda,.rola #perguntas{padding-top:210px}
+ .rola #marcar{padding-bottom:240px}
+}
+@media(min-width:761px){#hoje .lead{max-width:44ch}}
+@media(max-width:760px){dl div{grid-template-columns:minmax(0,1fr)}}
+.registos{flex:1 0 100%;display:flex;flex-wrap:wrap;gap:20px 64px;padding-block:14px 22px}
+footer .registos a{display:flex;align-items:center;gap:18px;margin:0;text-decoration:none}
+.registos img{height:84px;width:auto;mix-blend-mode:multiply}
+.registos b{display:block;font-size:19px}
+.registos a:hover b{text-decoration:underline;text-underline-offset:4px}
+.falar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:40px}
+.falar p{flex:1 0 100%;max-width:none;font:400 var(--h3)/1.2 "Instrument Serif",Georgia,serif}
+.falar a{display:inline-flex;align-items:center;gap:12px;font-weight:600;text-decoration:none}
+symbol path,symbol rect,symbol circle{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ic{flex:none;display:grid;place-items:center;position:relative;width:36px;height:36px;border-radius:50%;background:var(--barro);color:var(--creme);transition:background-color .3s,color .3s,transform .5s cubic-bezier(.3,1.8,.5,1)}
+.ic svg{width:19px;height:19px}
+.ic::after{content:"";position:absolute;inset:-5px} /* zona de toque maior do que o círculo */
+a:hover>.ic,a:focus-visible>.ic{background:var(--creme);color:var(--castanho);transform:translateY(-3px) rotate(-8deg) scale(1.08)}
+.redes{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+footer .redes a{margin:0;padding:0;border-radius:8px}
+.redes .ic{background:var(--castanho)}
+.redes a:hover>.ic,.redes a:focus-visible>.ic{background:var(--barro);color:var(--creme)}
+footer .redes .livro{margin-left:14px;padding:12px 0;border-radius:0}
+@media(prefers-reduced-motion:reduce){a:hover>.ic,a:focus-visible>.ic{transform:none}}
+@media(max-width:760px){.falar a[href^=mailto]{flex:1 0 100%;font-size:clamp(14px,4.1vw,17px)}footer .redes .livro{flex:1 0 100%;margin-left:0}}
+.simbolos{position:absolute}
+@media(min-width:761px){.falar a[href^=mailto]{margin-right:14px}}
+@media(min-width:761px){.hero-text{margin-block:auto}.hero{padding-block:20px 28px}}
+@media(min-width:761px) and (max-width:1100px){.hero-text p{max-width:28ch}}
+@media(min-width:761px){.retrato{max-height:calc(100svh - 64px - 2*var(--pad))}}
+.logo span+span{font-weight:500;font-size:.86em}
+nav a{white-space:nowrap}
+@media(min-width:901px) and (max-width:1080px){nav{gap:18px}nav a{font-size:15px}.top{gap:20px}}
+.servicos svg{max-width:min(100%,46vh)}
+@media(min-width:761px){.servicos,.passos{margin-top:clamp(20px,4vh,44px)}.hoje{margin-top:clamp(20px,3.5vh,40px)}}
+.falar{column-gap:10px}.falar a{gap:10px;min-height:44px}

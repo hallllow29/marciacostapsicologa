@@ -1,1 +1,10 @@
-README
+# Márcia Costa Psicologia
+
+Site estático, sem build, sem cookies e sem pedidos a terceiros.
+
+Ver localmente: python3 -m http.server 8000 -d public
+Cloudflare Pages: sem build command, output directory `public`.
+
+Antes de lançar:
+- Juntar a política de privacidade (o formulário de marcação do Google já a menciona)
+- Remover a linha noindex

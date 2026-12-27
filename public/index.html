@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Márcia Costa, psicóloga clínica</title>
+<meta name="description" content="Consultas de psicologia online e presenciais em Amares, com Márcia Costa, psicóloga clínica. Ansiedade, humor e relações.">
+<!-- RASCUNHO: remover esta linha quando o site for lançado -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffefe7">
+<meta property="og:title" content="Márcia Costa, psicóloga clínica">
+<meta property="og:description" content="Há nós que se desatam melhor a dois.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="simbolos" width="0" height="0" aria-hidden="true">
+  <symbol id="i-email" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M4 8l8 5.8L20 8"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M16.8 7.2h.01"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8 11v5.5M8 7.7h.01M12 16.5V11M12 13.4c0-3.2 4.3-3.2 4.3 0v3.1"/></symbol>
+</svg>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <a class="logo" href="#inicio"><span>Márcia Costa</span> <span>Psicóloga Clínica</span></a>
+  <nav aria-label="Principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#hoje">O que sentes</a>
+    <a href="#ajuda">Como ajudo</a>
+    <a href="#primeira-consulta">Primeira consulta</a>
+    <a href="#perguntas">Perguntas</a>
+  </nav>
+  <a class="btn small" href="#marcar">Marcar consulta</a>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <canvas id="nos" aria-hidden="true"></canvas>
+  <div class="hero-text">
+    <h1>Há nós que <br>se desatam <br><em>melhor a dois.</em></h1>
+    <p>Consultas de psicologia online e presenciais. Podes chegar sem saber por onde começar.</p>
+    <a class="btn" href="#marcar">Marcar consulta</a>
+  </div>
+  <div class="breath">
+    <button id="respirar" type="button">Respirar e desatar</button>
+    <p id="fase" aria-live="polite">Três respirações, trinta segundos.</p>
+  </div>
+</section>
+
+<section class="band" id="sobre">
+  <div class="sobre">
+    <div class="retrato"><img src="marcia.webp" width="900" height="1350" alt="Márcia Costa, sentada, de casaco castanho e óculos, a olhar para a câmara"></div>
+    <div>
+      <h2>Olá, sou a Márcia</h2>
+      <p>Sou psicóloga clínica e acompanho sobretudo jovens e adultos, em temas como ansiedade, humor, relações interpessoais e desenvolvimento pessoal. Antes disso, trabalhei em contexto clínico multidisciplinar, com crianças, jovens e adultos.</p>
+      <p>Valorizo profundamente a empatia, a ética e o compromisso com quem me procura. A relação de confiança e a colaboração são, para mim, a base de todo o processo.</p>
+      <dl>
+        <div><dt>Formação</dt><dd>Licenciatura e mestrado em Psicologia, Universidade do Minho</dd></div>
+        <div><dt>Abordagem</dt><dd>Terapia Cognitivo-Comportamental e Terapia de Esquemas, em formação contínua desde 2023</dd></div>
+        <div><dt>Cédula profissional</dt><dd>29749</dd></div>
+        <div><dt>Registo ERS</dt><dd>E184010</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="hoje">
+  <h2>O que te anda na cabeça?</h2>
+  <p class="lead">Escolhe a frase que mais se parece com os teus dias. Fica só no teu ecrã e não é um diagnóstico.</p>
+  <div class="hoje">
+    <div class="frases" id="frases" role="group" aria-label="Frases"></div>
+    <div class="resposta" aria-live="polite">
+      <p id="resposta"></p>
+      <a class="btn" href="#marcar">Falar sobre isto</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ajuda">
+  <h2>Três fios que costumam trazer pessoas à consulta</h2>
+  <div class="servicos">
+    <article>
+      <svg viewBox="0 0 360 170" aria-hidden="true"><path d="M-5 120C60 120 70 40 130 40s70 100 20 100-50-90 20-100 80 80 190 50"/></svg>
+      <h3>Ansiedade</h3>
+      <p>Preocupação que não desliga, corpo em alerta, exaustão ou burnout. Procuramos o que a alimenta e o que te ajuda a abrandar.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 360 170" aria-hidden="true"><path d="M-5 50C50 50 60 55 95 95S150 150 190 135 250 40 365 45"/></svg>
+      <h3>Humor</h3>
+      <p>Tristeza que se instala, falta de vontade, dias todos iguais. Olhamos para o que mudou e retomamos o caminho em passos pequenos.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 360 170" aria-hidden="true"><path d="M-5 45C70 45 90 130 160 130S260 45 365 45"/><path class="alt" d="M-5 130C70 130 90 45 160 45S260 130 365 130"/></svg>
+      <h3>Relações</h3>
+      <p>Com os outros e contigo. Discussões que se repetem, limites difíceis de pôr, uma voz interior demasiado exigente.</p>
+    </article>
+  </div>
+</section>
+
+<section class="band dark" id="primeira-consulta">
+  <h2>A primeira consulta é uma conversa, <em>não um exame</em></h2>
+  <div class="vao"><svg class="fio" viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 90C60 10 150 10 160 90S60 160 70 80 210 10 240 80 150 160 170 60 330 60 400 100 500 20 550 50 500 150 490 90 640 60 780 90 980 70 1210 80"/></svg></div>
+  <ol class="passos">
+    <li><h3>Antes</h3><p>Preenches o pedido de marcação e escolhes o horário e o formato que preferes. Respondo em 48 horas úteis.</p></li>
+    <li><h3>Durante</h3><p>São cerca de 50 minutos. Contas o que quiseres, pela ordem que quiseres, e podes sempre dizer «hoje não quero falar disso».</p></li>
+    <li><h3>Depois</h3><p>Definimos em conjunto os próximos passos e o ritmo. Também podes decidir com calma se queres continuar.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="perguntas">
+  <div class="faq">
+    <h2>Perguntas que quase toda a gente faz</h2>
+    <div>
+      <details open><summary>O meu problema é «grave» o suficiente?</summary><p>Não há um mínimo. Se algo te ocupa espaço, tira o sono ou se repete há demasiado tempo, já é motivo para conversar.</p></details>
+      <details><summary>O que eu disser fica entre nós?</summary><p>Sim. As consultas estão protegidas pelo sigilo profissional. As exceções são raras, como uma situação de perigo sério para ti ou para outra pessoa.</p></details>
+      <details><summary>Posso alternar entre online e presencial?</summary><p>Sim, conforme a disponibilidade. Podes escolher o formato misto logo no pedido de marcação.</p></details>
+      <details><summary>Com que frequência são as consultas?</summary><p>No início costumam ser semanais ou quinzenais. Depois vamos ajustando, consoante as tuas necessidades e os teus progressos. E podes parar quando quiseres.</p></details>
+      <details><summary>Vais receitar-me medicação?</summary><p>Não. Os psicólogos não prescrevem medicação. Se fizer sentido uma avaliação médica, falamos sobre isso.</p></details>
+      <details><summary>E se não souber o que dizer?</summary><p>Acontece muito, e não faz mal. Ajudar-te a começar é parte do meu trabalho.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="marcar">
+  <h2>Puxamos a ponta <em>do fio?</em></h2>
+  <div class="convite">
+    <p>O primeiro passo pode ser pequeno. Conta-me em poucas linhas o que te traz e que horário te dá mais jeito. Eu respondo em 48 horas úteis e combinamos o resto.</p>
+    <a class="btn light" href="https://forms.gle/iN8MqSAbmqyYRrfz6" target="_blank" rel="noopener">Pedir marcação</a>
+    <ul class="precos"><li>Online, 45 €</li><li>Presencial em Amares, 50 €</li><li>Cerca de 50 minutos</li></ul>
+  </div>
+  <div class="falar">
+    <p>Preferes falar comigo primeiro?</p>
+    <a href="mailto:marciacosta.psicoterapia@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-email"/></svg></span>marciacosta.psicoterapia@gmail.com</a>
+    <a href="https://www.instagram.com/marciacosta_psicologa/" target="_blank" rel="noopener" aria-label="Instagram"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-instagram"/></svg></span></a>
+    <a href="https://www.linkedin.com/in/m%C3%A1rcia-costa-/" target="_blank" rel="noopener" aria-label="LinkedIn"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-linkedin"/></svg></span></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="registos">
+    <a href="https://www.ordemdospsicologos.pt/" target="_blank" rel="noopener"><img src="logo-opp.png" width="150" height="179" alt="Ordem dos Psicólogos"><span>Cédula profissional <b>29749</b></span></a>
+    <a href="https://www.ers.pt/" target="_blank" rel="noopener"><img src="logo-ers.svg" width="129" height="68" alt="Entidade Reguladora da Saúde"><span>Registo ERS <b>E184010</b></span></a>
+  </div>
+  <p>Márcia Costa, psicóloga clínica</p>
+  <div class="redes">
+    <a href="mailto:marciacosta.psicoterapia@gmail.com" aria-label="Email"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-email"/></svg></span></a>
+    <a href="https://www.instagram.com/marciacosta_psicologa/" target="_blank" rel="noopener" aria-label="Instagram"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-instagram"/></svg></span></a>
+    <a href="https://www.linkedin.com/in/m%C3%A1rcia-costa-/" target="_blank" rel="noopener" aria-label="LinkedIn"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-linkedin"/></svg></span></a>
+    <a class="livro" href="https://www.livroreclamacoes.pt/Inicio/">Livro de Reclamações</a>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
